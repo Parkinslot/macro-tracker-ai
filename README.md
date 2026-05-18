@@ -33,4 +33,4 @@ Bot de Telegram desarrollado en Python para seguimiento inteligente de nutrició
 
 ## Autor
 
-Tu Nombre
+Juan Owen Byrne
