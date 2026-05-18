@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+.env
+meal_plan_history.json
+user_profiles.json
